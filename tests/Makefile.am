@@ -12,6 +12,7 @@ EXTRA_PROGRAMS = \
   Test_fermion_flow			\
   Test_field_io             \
   Test_nersc_io             \
+  Test_ildg_io              \
   Test_free_prop            \
   Test_gamma3pt             \
   Test_gradient_flow		\
@@ -56,6 +57,9 @@ Test_field_io_LDADD=-lHadrons -lGrid
 
 Test_nersc_io_SOURCES=Test_nersc_io.cpp
 Test_nersc_io_LDADD=-lHadrons -lGrid
+
+Test_ildg_io_SOURCES=Test_ildg_io.cpp
+Test_ildg_io_LDADD=-lHadrons -lGrid
 
 Test_free_prop_SOURCES=Test_free_prop.cpp
 Test_free_prop_LDADD=-lHadrons -lGrid
